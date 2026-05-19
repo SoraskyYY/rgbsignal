@@ -1,0 +1,6 @@
+pyzmq>=4.0.0
+numpy>=2,<2.3
+opencv-python
+PyQt5
+pyqtgraph
+requests

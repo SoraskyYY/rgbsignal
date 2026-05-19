@@ -1,0 +1,48 @@
+# RGB 信号可视化工具配置示例
+# 将此文件复制为 config.json 并修改参数后使用
+
+{
+    "rtsp": {
+        "url": "rtsp://192.168.88.10/image",
+        "buffer_size": 1,
+        "timeout_ms": 5000
+    },
+    "uvc": {
+        "device": "/dev/video0",
+        "width": 640,
+        "height": 480,
+        "fps": 30,
+        "format": "YUYV"
+    },
+    "zmq": {
+        "host": "192.168.88.10",
+        "port": 31679,
+        "timeout_ms": 1000
+    },
+    "http_server": {
+        "host": "0.0.0.0",
+        "port": 27739
+    },
+    "signal_processing": {
+        "history_seconds": 30,
+        "fps": 30,
+        "group1_patches": 9,
+        "group2_patches": 9
+    },
+    "ui": {
+        "window_width": 1920,
+        "window_height": 1200,
+        "update_interval_ms": 100,
+        "video_display_height": 400,
+        "colors": {
+            "theme": "white",
+            "signal_group1": "red",
+            "signal_group2": "blue"
+        }
+    },
+    "roi": {
+        "default_uvc_roi": [0.4, 0.4, 0.6, 0.6],
+        "default_rtsp_roi": [0.4, 0.4, 0.6, 0.6],
+        "min_roi_size": 0.1
+    }
+}
